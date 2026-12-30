@@ -110,7 +110,7 @@ Welcome to my GitHub profile! I am a passionate Computer Science Engineering stu
 
 ## 🔗 Connect With Me
 
-- GitHub: https://github.com/Karishma Banu D
+- GitHub: https://github.com/KarishmAbanu22
 - LinkedIn: [https://www.linkedin.com/in/karishma-banu-d-8a6541334?utm_source=share_via&utm_content=profile&utm_medium=member_android]
 - Email: karishmabanu791@gmail.com
 
